@@ -155,5 +155,3 @@ LLM-Penetration-Testing-KnowledgeBase/
 - [[32-Tools/Tool-Index]] - All tools
 
 ---
-
-*Version 1.0.0 | Built with ❤️ for the AI Security Community*
